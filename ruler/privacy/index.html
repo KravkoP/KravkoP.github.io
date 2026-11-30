@@ -45,6 +45,7 @@
   <li><strong>Preferences &amp; calibration:</strong> Default measurement units, screen ruler calibration, daily free AR counter, and UI preferences are stored locally via Android DataStore.</li>
   <li><strong>In-app purchases:</strong> Optional Pro subscriptions and lifetime upgrades are processed exclusively by Google Play Billing. We never receive or store your payment card or billing details.</li>
   <li><strong>No personal data servers:</strong> We do not operate our own server storing your photos, measurements, or personal profiles, and the app does not request device GPS location permissions, contacts, or microphone access.</li>
+  <li><strong>Free measurement limit:</strong> To count the free daily AR measurements per device (so the limit survives clearing app data or reinstalling), the app sends a one-way hashed device identifier (a SHA-256 hash of the Android ID combined with the app package name, which cannot be reversed to the Android ID) and the number of free measurements used to our limit-counting service. No photos, camera frames, measurements, names or other personal data are sent.</li>
 </ul>
 
 <h2 id="4-third-party-services">4. Third-party services</h2>
