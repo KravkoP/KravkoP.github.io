@@ -44,6 +44,8 @@
   <li><strong>Age Requirement:</strong> You must be 18 years of age or older to use the AI photo identification feature.</li>
 </ul>
 
+<p><strong>Device identifier for free-use limits:</strong> To count the free daily identifications per device (so that clearing the app data does not reset them), the app sends a one-way hash of the Android ID combined with the app package name (SHA-256). The server hashes it again with a secret before storing it. The raw Android ID is never sent, the hash cannot be reversed into it, and it is not used for advertising or tracking.</p>
+
 <h2 id="gold-market-prices">Precious Metal Spot Prices</h2>
 <p>The Gold tab displays spot market prices and historical trends for gold, silver, platinum, and palladium. Market quotes are fetched anonymously via our server. No personal data or device identifiers are sent with price quote requests.</p>
 
