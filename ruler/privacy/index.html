@@ -42,17 +42,16 @@
 <h2 id="3-information-saved-on-your-device">3. Information saved on your device</h2>
 <ul>
   <li><strong>Measurement history &amp; folders:</strong> Saved measurements, labels, thumbnails, and custom folders are stored locally in private app storage on your device.</li>
-  <li><strong>Preferences &amp; calibration:</strong> Default measurement units, screen ruler calibration, daily free AR counter, and UI preferences are stored locally via Android DataStore.</li>
+  <li><strong>Preferences &amp; calibration:</strong> Default measurement units, screen ruler calibration, and UI preferences are stored locally via Android DataStore.</li>
   <li><strong>In-app purchases:</strong> Optional Pro subscriptions and lifetime upgrades are processed exclusively by Google Play Billing. We never receive or store your payment card or billing details.</li>
   <li><strong>No personal data servers:</strong> We do not operate our own server storing your photos, measurements, or personal profiles, and the app does not request device GPS location permissions, contacts, or microphone access.</li>
-  <li><strong>Free measurement limit:</strong> To count the free daily AR measurements per device (so the limit survives clearing app data or reinstalling), the app sends a one-way hashed device identifier (a SHA-256 hash of the Android ID combined with the app package name, which cannot be reversed to the Android ID) and the number of free measurements used to our limit-counting service. No photos, camera frames, measurements, names or other personal data are sent.</li>
 </ul>
 
 <h2 id="4-third-party-services">4. Third-party services</h2>
 <p>The app integrates trusted Google SDKs:</p>
 <ul>
   <li><strong>Google AdMob (Google Mobile Ads SDK):</strong> The free version displays full-screen ads (app open, interstitial, and opt-in rewarded) and optional native ads; the app contains no banner ads. To deliver and measure ads, AdMob may collect your device Advertising ID, App Set ID, IP address (for approximate geographic location), app interaction events, and diagnostics.</li>
-  <li><strong>Google Firebase (Analytics, Crashlytics, Remote Config):</strong> Collects aggregate feature usage events, crash stack traces, device model/OS diagnostics, and fetches remote configuration parameters (such as ad pacing and free daily limit defaults).</li>
+  <li><strong>Google Firebase (Analytics, Crashlytics, Remote Config):</strong> Collects aggregate feature usage events, crash stack traces, device model/OS diagnostics, and fetches remote configuration parameters (such as ad pacing and similar settings).</li>
   <li><strong>Google Play Services (Billing &amp; In-App Review):</strong> Handles purchases, subscription status restoration, and optional Google Play review prompts.</li>
 </ul>
 <p>Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
