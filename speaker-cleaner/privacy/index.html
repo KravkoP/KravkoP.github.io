@@ -54,6 +54,8 @@
 <h2 id="4-data-stored-on-your-phone">4. Data stored on your phone</h2>
 <p>Your settings (mode, level, duration, booster level, language), the cleaning history (date, mode, duration, finished or stopped) and the last loudness check are stored only in the App's private storage on your phone. We do not run servers that receive them. Android may include these settings in your own device backup to your Google account if backup is turned on; advertising counters and the consent cache are excluded from backup.</p>
 
+<p>Free daily use limits: to keep the free daily allowance of the high volume boost and the tone generator from being reset by clearing the App's data, the App sends a one-way hash (SHA-256) of your Android ID combined with the App's package name, and the feature name (high boost or tone generator) to our free-limit server (a Cloudflare Worker). The server stores only this hash and the number of free uses today; it cannot be turned back into your Android ID, and it is not used for advertising or linked to your identity. If you are offline, the App uses the last known count.</p>
+
 <h2 id="5-third-party-services">5. Information collected by third-party services</h2>
 <ul>
 <li><strong>Google Mobile Ads (AdMob) and its mediation partners:</strong> may collect the IP address (to estimate an approximate region), the Android advertising ID (<code>AD_ID</code>), App Set ID, device and app information and ad interactions to show and measure ads and to prevent fraud. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</li>
