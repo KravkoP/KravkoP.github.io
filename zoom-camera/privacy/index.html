@@ -41,6 +41,7 @@
 <li>your IP address, used briefly for rate limiting and not stored in logs.</li>
 </ul>
 <p>The device free-use counter is kept so that reinstalling or clearing the app does not reset it; daily and monthly counters are kept only as long as needed for those limits. To ask for deletion, email us.</p>
+<p>The same one-way device hash is also sent to a small counter service (Cloudflare Worker) that counts the free daily background removal, so that clearing the app data or reinstalling does not reset it. Only the hash, the app package name and the counter are stored; no photos are sent.</p>
 
 <h2 id="4-third-party-services">4. Third-party services</h2>
 <ul>
