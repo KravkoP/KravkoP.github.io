@@ -31,12 +31,13 @@
 
 <h2 id="2-information-the-app-handles-locally">2. Information the app handles locally</h2>
 <ul>
-<li><strong>Theme settings &amp; preferences:</strong> Selected theme packs, custom wallpaper configurations, widget settings, daily gift rewards, and day/night auto-switching schedules are stored <strong>strictly on your device</strong> using local storage.</li>
+<li><strong>Theme settings &amp; preferences:</strong> Selected theme packs, custom wallpaper configurations, widget settings, the prizes of the daily gift, and day/night auto-switching schedules are stored <strong>strictly on your device</strong> using local storage.</li>
 <li><strong>Wallpaper application (<code>SET_WALLPAPER</code>):</strong> The app sets home and lock screen wallpapers locally on your request via Android's WallpaperManager. Your wallpapers or device photos are never uploaded or transmitted to any server.</li>
 <li><strong>Pinned shortcuts (<code>INSTALL_SHORTCUT</code>):</strong> Creating aesthetic icon shortcuts uses standard Android launcher APIs locally. We do not track or monitor which third-party apps you launch.</li>
 <li><strong>Apps on your home screen:</strong> To suggest which installed app gets which icon, the app reads the names of apps that have a launcher icon, on your device only, after you accept a short notice. The list is never stored on a server or sent anywhere. The app does not request the "all installed apps" permission.</li>
 <li><strong>Photo frame widget:</strong> A photo you pick through the Android photo picker is copied into the app's private storage for the widget and never uploaded.</li>
 <li><strong>Modify system settings (<code>WRITE_SETTINGS</code>):</strong> Optional. Only if you allow it, the Control Center changes screen brightness and auto-rotate when you move those controls.</li>
+<li><strong>Free daily gift:</strong> To count the one free daily gift per device, the app sends our server a one-way hashed device identifier (a SHA-256 hash derived from the Android ID and the app package name, which cannot be turned back into the Android ID) together with the gift count. It is used only to count the free gift, so that clearing app data or reinstalling does not reset the daily limit. It is not used for advertising or profiling and is not shared. The counter is kept as long as the app is offered.</li>
 <li><strong>Purchases:</strong> Pro subscriptions and one-time purchases are processed securely by Google Play Billing. We never receive or store your credit card or billing details.</li>
 <li>We do <strong>not</strong> collect your name, email, phone number, contacts, microphone, camera, or precise GPS location.</li>
 </ul>
@@ -93,7 +94,7 @@
 <p>The app is intended for general audiences aged 18 and over and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
 
 <h2 id="7-data-retention-and-security">7. Data retention and security</h2>
-<p>We do not store your personal information on our own servers. SDK data transmission is encrypted in transit using industry-standard TLS/HTTPS protocols.</p>
+<p>We do not store your personal information on our own servers; the only thing our server keeps is the one-way hashed device identifier and gift counter described in section 2. SDK data transmission is encrypted in transit using industry-standard TLS/HTTPS protocols.</p>
 
 <h2 id="8-your-rights">8. Your rights</h2>
 <p>Under GDPR, CCPA/CPRA, and relevant privacy frameworks, you have rights to access, delete, or limit processing of personal information. Inquiries may be sent to <a href="mailto:bebrasoftai@gmail.com">bebrasoftai@gmail.com</a>.</p>
